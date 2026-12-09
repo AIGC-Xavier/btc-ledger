@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/AIGC-Xavier/btc-ledger/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 [![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/AIGC-Xavier/btc-ledger/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
-A slow EMA trend-following bot for make.fun's "BTC Ledger: Trade 3 Assets, Keep the Most BTC" bounty, $50 in USDC. It starts with 1 BTC of paper money and trades ETH, SOL and RAY against BTC on 15-minute candles, judged on the BTC it keeps times one minus its worst drawdown. See STRATEGY.md for how it decides.
+A slow EMA trend-following bot for make.fun's "BTC Ledger: Trade 14 Assets, Keep the Most BTC" bounty, $50 in USDC. It starts with 1 BTC of paper money and trades 3 of the 14 assets — ETH, SOL and RAY — against BTC on 15-minute candles, judged on the BTC it keeps times one minus its worst drawdown. See STRATEGY.md for how it decides.
 
 ## Run it
 
@@ -28,7 +28,7 @@ It reads one candle per line on stdin and writes one decision per line on stdout
 [![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/AIGC-Xavier/btc-ledger/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 [![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/AIGC-Xavier/btc-ledger/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
-一个慢速 EMA 趋势跟踪机器人，参加 make.fun 的 “BTC Ledger: Trade 3 Assets, Keep the Most BTC”（BTC 账本：交易 3 种资产，保留最多 BTC）赏金任务，奖金 50 USDC。它以 1 个 BTC 的模拟资金起步，在 15 分钟 K 线上用 ETH、SOL 和 RAY 对 BTC 做交易，评分标准是保留下来的 BTC 数量乘以（1 减去最大回撤）。决策方式见 STRATEGY.md。
+一个慢速 EMA 趋势跟踪机器人，参加 make.fun 的 “BTC Ledger: Trade 14 Assets, Keep the Most BTC”（BTC 账本：交易 14 种资产，保留最多 BTC）赏金任务，奖金 50 USDC。它以 1 个 BTC 的模拟资金起步，在 15 分钟 K 线上用其中 3 种资产——ETH、SOL 和 RAY——对 BTC 做交易，评分标准是保留下来的 BTC 数量乘以（1 减去最大回撤）。决策方式见 STRATEGY.md。
 
 ## 运行
 
